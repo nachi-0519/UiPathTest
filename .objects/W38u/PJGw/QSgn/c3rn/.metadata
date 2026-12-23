@@ -1,0 +1,14 @@
+﻿{
+  "Name": "マウス スクロール",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "c3rnyFdRuUuLAmmO_ySCCQ",
+  "Reference": "IoG_NeJoC0yTz0tVd9a6NA/c3rnyFdRuUuLAmmO_ySCCQ",
+  "ParentRef": "IoG_NeJoC0yTz0tVd9a6NA/QSgnegNf-E-rjBKoH5UJrQ",
+  "Created": "2026-12-17T03:04:15.2939908Z",
+  "Updated": "2026-12-17T03:04:15.2939908Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

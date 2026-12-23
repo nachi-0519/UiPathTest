@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT dependents",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "J-ZWDvPePECIb_8bcvVfKQ",
+  "Reference": "IoG_NeJoC0yTz0tVd9a6NA/J-ZWDvPePECIb_8bcvVfKQ",
+  "ParentRef": "IoG_NeJoC0yTz0tVd9a6NA/ubxP35yDoEiDEvzzdxQ1Bg",
+  "Created": "2026-12-17T02:45:39.3579913Z",
+  "Updated": "2026-12-17T02:45:39.3579913Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

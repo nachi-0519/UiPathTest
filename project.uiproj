@@ -1,0 +1,6 @@
+{
+  "Name": "Orchestratorリソース",
+  "ProjectType": "Process",
+  "Description": "Working with Orchestrator resources as an automation developer (v2024.10)\r\n",
+  "MainFile": "Main.xaml"
+}

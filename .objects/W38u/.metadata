@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome ACME System 1 - Log In",
+  "Type": "App",
+  "Id": "W38uL68Xjk-aDjJwL8SqvA",
+  "Reference": "IoG_NeJoC0yTz0tVd9a6NA/W38uL68Xjk-aDjJwL8SqvA",
+  "Created": "2026-12-17T02:03:34.0469732Z",
+  "Updated": "2026-12-17T02:03:34.0469732Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

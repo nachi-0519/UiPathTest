@@ -1,0 +1,47 @@
+{
+  "version": "2.0",
+  "resources": [
+    {
+      "activityDisplayName": "資格情報を取得",
+      "activityId": "GetRobotCredential_1",
+      "resource": "asset",
+      "key": "moonstone1996n@gmail.com's workspace.ACMEログイン情報",
+      "id": "assetmoonstone1996n@gmail.com's workspace.ACMEログイン情報moonstone1996n@gmail.com's workspaceFalseACMEログイン情報False",
+      "value": {
+        "folderPath": {
+          "defaultValue": "moonstone1996n@gmail.com's workspace",
+          "isExpression": false
+        },
+        "name": {
+          "defaultValue": "ACMEログイン情報",
+          "isExpression": false
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    },
+    {
+      "activityDisplayName": "キュー アイテムを一括追加",
+      "activityId": "BulkAddQueueItems_1",
+      "resource": "queue",
+      "key": "moonstone1996n@gmail.com's workspace.ACME Bank Test",
+      "id": "queuemoonstone1996n@gmail.com's workspace.ACME Bank Testmoonstone1996n@gmail.com's workspaceFalseACME Bank TestFalse",
+      "value": {
+        "folderPath": {
+          "defaultValue": "moonstone1996n@gmail.com's workspace",
+          "isExpression": false,
+          "displayName": "Folder path"
+        },
+        "name": {
+          "defaultValue": "ACME Bank Test",
+          "isExpression": false,
+          "displayName": "Queue name"
+        }
+      },
+      "metadata": {
+        "BindingsVersion": "2.2"
+      }
+    }
+  ]
+}

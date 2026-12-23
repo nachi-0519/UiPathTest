@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Add Account",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "lp2QpyUiOEu0W8cTUm7BDA",
+  "Reference": "IoG_NeJoC0yTz0tVd9a6NA/lp2QpyUiOEu0W8cTUm7BDA",
+  "ParentRef": "IoG_NeJoC0yTz0tVd9a6NA/ubxP35yDoEiDEvzzdxQ1Bg",
+  "Created": "2026-12-17T02:46:02.5654184Z",
+  "Updated": "2026-12-17T02:46:02.5654184Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

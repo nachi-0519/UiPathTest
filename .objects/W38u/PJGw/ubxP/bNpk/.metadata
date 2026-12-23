@@ -1,0 +1,14 @@
+﻿{
+  "Name": "INPUT city-state-zip",
+  "Type": "Element",
+  "TaxonomyType": "Input",
+  "Id": "bNpktpXf10ClHLJkjTxwPg",
+  "Reference": "IoG_NeJoC0yTz0tVd9a6NA/bNpktpXf10ClHLJkjTxwPg",
+  "ParentRef": "IoG_NeJoC0yTz0tVd9a6NA/ubxP35yDoEiDEvzzdxQ1Bg",
+  "Created": "2026-12-17T02:42:58.4630549Z",
+  "Updated": "2026-12-17T02:42:58.4630549Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

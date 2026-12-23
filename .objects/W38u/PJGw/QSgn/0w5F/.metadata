@@ -1,0 +1,14 @@
+﻿{
+  "Name": "Bank",
+  "Type": "Element",
+  "TaxonomyType": "Button",
+  "Id": "0w5F6m5HlUaeujqEqGqBvA",
+  "Reference": "IoG_NeJoC0yTz0tVd9a6NA/0w5F6m5HlUaeujqEqGqBvA",
+  "ParentRef": "IoG_NeJoC0yTz0tVd9a6NA/QSgnegNf-E-rjBKoH5UJrQ",
+  "Created": "2026-12-17T02:32:33.8749405Z",
+  "Updated": "2026-12-17T02:32:33.8749405Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

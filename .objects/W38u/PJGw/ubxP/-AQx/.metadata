@@ -1,0 +1,14 @@
+﻿{
+  "Name": "クリック 'Bank'",
+  "Type": "Element",
+  "TaxonomyType": "Label",
+  "Id": "-AQxO4lm2U2koGN-G2OaUw",
+  "Reference": "IoG_NeJoC0yTz0tVd9a6NA/-AQxO4lm2U2koGN-G2OaUw",
+  "ParentRef": "IoG_NeJoC0yTz0tVd9a6NA/ubxP35yDoEiDEvzzdxQ1Bg",
+  "Created": "2026-12-17T03:02:20.0387766Z",
+  "Updated": "2026-12-17T03:02:20.0387766Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.10.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.9.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
